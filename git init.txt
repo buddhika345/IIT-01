@@ -1,0 +1,26 @@
+git init
+git add .
+git commit -m "First live website demo"
+git branch -M main
+git remote add origin https://github.com/USERNAME/node-live-website.git
+git push -u origin main
+
+
+<<<<<<git@github.com: Permission denied (publickey)
+fatal: Could not read from remote repository>>>>> ERROR FIX CODE
+
+git remote -v
+
+<<<<<<<origin  git@github.com:username/repo-name.git (fetch)
+origin  git@github.com:username/repo-name.git (push)>>>>>>>>OUTPUT
+
+example : 
+git remote set-url origin https://github.com/pradeepwijerathna/node-live-website.git
+git push -u origin main
+
+
+git remote remove origin
+git remote -v
+git remote add origin https://github.com/buddhika345/IIT-01.git
+git remote -v
+git push -u origin main
